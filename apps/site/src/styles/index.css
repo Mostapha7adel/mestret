@@ -1,0 +1,121 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+.leaflet-container {
+  font-family: inherit;
+  background: #f8fafc;
+}
+
+.leaflet-control-attribution {
+  font-size: 11px;
+}
+
+.leaflet-control-zoom {
+  border: 0 !important;
+  box-shadow: 0 10px 30px rgba(15, 23, 42, 0.12) !important;
+}
+
+.leaflet-control-zoom a {
+  border: 1px solid #e5e7eb !important;
+  color: #111827 !important;
+}
+
+.syria-map-icon-wrapper,
+.syria-user-icon-wrapper {
+  background: transparent;
+  border: 0;
+}
+
+.syria-map-marker {
+  position: relative;
+  width: 44px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.syria-map-marker span {
+  width: 36px;
+  height: 36px;
+  border-radius: 999px;
+  border: 3px solid #fff;
+  box-shadow: 0 10px 22px rgba(15, 23, 42, 0.22);
+  position: relative;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  overflow: visible;
+}
+
+.syria-map-marker span::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -14px;
+  width: 0;
+  height: 0;
+  border-left: 10px solid transparent;
+  border-right: 10px solid transparent;
+}
+
+.syria-map-marker.restaurant span {
+  background: #f97316;
+}
+
+.syria-map-marker.restaurant span::after {
+  border-top: 14px solid #f97316;
+}
+
+.syria-map-marker.cafe span {
+  background: #0ea5e9;
+}
+
+.syria-map-marker.cafe span::after {
+  border-top: 14px solid #0ea5e9;
+}
+
+.syria-map-marker.dessert span {
+  background: #ec4899;
+}
+
+.syria-map-marker.dessert span::after {
+  border-top: 14px solid #ec4899;
+}
+
+.syria-map-marker.fastfood span {
+  background: #22c55e;
+}
+
+.syria-map-marker.fastfood span::after {
+  border-top: 14px solid #22c55e;
+}
+
+.syria-map-marker.selected {
+  transform: scale(1.08);
+}
+
+.syria-map-marker.selected span {
+  box-shadow: 0 14px 28px rgba(15, 23, 42, 0.28);
+}
+
+.syria-user-marker {
+  width: 24px;
+  height: 24px;
+  border-radius: 999px;
+  background: rgba(37, 99, 235, 0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.syria-user-marker span {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: #2563eb;
+  border: 2px solid #ffffff;
+  box-shadow: 0 0 0 6px rgba(37, 99, 235, 0.15);
+}
